@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Hossain: resume</title>
+<meta name="description" content="Resume of Hamza Hossain: CSE student, builder of software and hardware.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root { --ink: #16161a; --muted: #55555c; --accent: #c4161c; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #ececee; color: var(--ink); font: 10.5pt/1.4 "Segoe UI", system-ui, Arial, sans-serif; }
+.page { width: 210mm; min-height: 297mm; margin: 12px auto; padding: 14mm 15mm; background: #fff; }
+h1 { margin: 0; font: 700 24pt/1.1 "JetBrains Mono", monospace; letter-spacing: -0.02em; }
+.tag { margin: 2px 0 6px; color: var(--accent); font-weight: 600; }
+.contact { margin: 0 0 8px; color: var(--muted); }
+.contact a, a { color: inherit; }
+h2 { margin: 12px 0 4px; padding-bottom: 2px; border-bottom: 1.5px solid var(--ink); font: 700 10pt/1.2 "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: 0.08em; }
+p { margin: 3px 0; } ul { margin: 2px 0 6px; padding-left: 16px; } li { margin: 1px 0; }
+.row { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; } .row b { font-weight: 700; } .row span { color: var(--muted); white-space: nowrap; }
+.stack { color: var(--muted); font-size: 9.5pt; }
+dl { margin: 2px 0; display: grid; grid-template-columns: 34mm 1fr; gap: 1px 8px; } dt { font-weight: 700; } dd { margin: 0; }
+.back { text-align: center; font: 9pt "JetBrains Mono", monospace; margin: 8px; } .back a { color: var(--muted); }
+@media print { html, body { background: #fff; margin: 0; height: auto; } main.page { break-after: avoid; } .page { margin: 0; padding: 9mm 13mm; width: auto; font-size: 9.8pt; min-height: 0; } .back { display: none; } a { text-decoration: none; } @page { size: A4; margin: 0; } }
+@media (max-width: 800px) { .page { width: auto; margin: 0; padding: 18px; } .row { flex-direction: column; gap: 0; } dl { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<p class="back"><a href="index.html">← back to the site</a></p>
+<main class="page">
+<h1>Hamza Hossain</h1>
+<p class="tag">Software and hardware builder · TypeScript developer</p>
+<p class="contact"><a href="mailto:hamzahossainphone@gmail.com">hamzahossainphone@gmail.com</a> · <a href="https://hamzahossain.me">hamzahossain.me</a> · <a href="https://github.com/MdHamzaHossain">github.com/MdHamzaHossain</a> · <a href="https://www.linkedin.com/in/hamza-hossain-li/">linkedin.com/in/hamza-hossain-li</a></p>
+
+<h2>Summary</h2>
+<p>CSE student who builds software and hardware, and tests what he builds. <b>National hackathon champion</b> (INIF 2026) and <b>national CTF finalist</b>, with an ICPC Asia Dhaka Regional appearance and an NDUB Code Clash championship. Projects range from an encrypted keyboard-and-mouse sharing tool to a test-first event calendar and a compass-based friend finder.</p>
+
+<h2>Projects</h2>
+<div class="row"><b>gremLAN</b><span>Rust · in development</span></div>
+<ul>
+<li>One mouse and keyboard across a Windows PC and Linux laptops, with a shared clipboard and folder, over an encrypted link.</li>
+<li>Every permission is checked on the machine being controlled; Noise protocol with pinned keys. 470 passing tests on the Windows PC, with a public test matrix and threat model.</li>
+</ul>
+<div class="row"><b>CampusJai</b><span>React · Express · Prisma · SQLite</span></div>
+<ul>
+<li>One event calendar for students of every university in Bangladesh, with each university's exam days on it, so events avoid exam clashes.</li>
+<li>Built test-first: 415 tests in 50 suites, all passing. Only university emails are trusted.</li>
+</ul>
+<div class="row"><b>Beacon</b><span>Flutter · Firebase · Android, Windows, web</span></div>
+<ul>
+<li>Chat, then find each other: after a consent-based Find Me request, both people get a compass and radar showing direction and distance, with no maps.</li>
+<li>Either side can stop sharing at any time; push notifications through a free Cloudflare Worker; 23 themes.</li>
+</ul>
+
+<h2>Achievements</h2>
+<dl>
+<dt>2026</dt><dd><b>National Champion</b>, 3rd IAIT National IT Fest (INIF) hackathon, with DhakaPath (team TableTurners)</dd>
+<dt>2024</dt><dd><b>Regionalist</b>, ICPC Asia Dhaka Regional Contest (team NDUB)</dd>
+<dt>2026</dt><dd><b>National Finalist</b>, Capture the Flag, BUP CSE Fest (team TableTurners)</dd>
+<dt>2026</dt><dd><b>National Finalist</b>, Calibration 2.0 CAD contest (SolidWorks), KUET</dd>
+<dt>2025</dt><dd>Champion, Code Clash, NDUB Computer Club (intra-university)</dd>
+<dt>2025</dt><dd>Finalist (top 15), Cennocraft structural builds in Minecraft, IUT Cennovation</dd>
+<dt>2025</dt><dd>2nd place, Impromptu Speech, NDUB English Club (intra-university)</dd>
+<dt>2025</dt><dd>3rd place, Essay Writing, NDUB English Club (intra-university)</dd>
+<dt>2026</dt><dd>3rd place, Extempore Speech, Autumn Fest, NDUB English Club (intra-university)</dd>
+<dt>2024</dt><dd>1st Runner-Up, Code Clash, NDUB Computer Club</dd>
+<dt>2025</dt><dd>Contestant, AUST Inter University Programming Contest</dd>
+</dl>
+
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Rust, TypeScript, JavaScript, C++, Dart, Python</dd>
+<dt>Web and apps</dt><dd>React, Node.js, Express, Prisma, Flutter, Firebase</dd>
+<dt>Hardware and CAD</dt><dd>ESP32, ATmega328P (Arduino/AVR), soldering and breadboard prototyping, SolidWorks, AutoCAD</dd>
+<dt>Practice</dt><dd>Test-first development, threat modelling, touch typing at 125 wpm (Monkeytype, best 15-second test)</dd>
+</dl>
+
+<h2>Education</h2>
+<div class="row"><b>B.Sc. in Computer Science and Engineering, Notre Dame University Bangladesh (NDUB)</b><span>Expected 2027</span></div>
+<p>CGPA 3.5 / 4.00 (current).</p>
+</main>
+</body>
+</html>

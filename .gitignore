@@ -1,0 +1,23 @@
+# Local AI kit, prompts and logs (Hamza's private records, never published)
+CLAUDE.md
+AGENTS.md
+handover.md
+promptLog.md
+contentReview.md
+notes/
+reviews/
+ui-mockups/
+.claude/
+
+# Untouched certificate originals, kept locally before conversion
+assets/certificates/_originals/
+
+# Secrets and editors
+.env
+.env.*
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+contentReview.md
